@@ -26,3 +26,62 @@ soc-windows-incident-investigation/
 └── dashboard/
     └── dashboard-description.md
 ```
+```# SOC Incident Investigation Report
+
+## Executive Summary
+
+A Windows security investigation was conducted
+using Windows Security Event Logs and Splunk.
+
+## Objective
+
+Identify suspicious authentication,
+privilege and process activity.
+
+## Data Sources
+
+Windows Security Logs
+Splunk
+
+## Events Investigated
+
+4624 - Successful Login
+4625 - Failed Login
+4672 - Special Privileges
+4688 - Process Creation
+4740 - Account Lockout
+4104 - PowerShell Script Block
+
+## Timeline
+
+[Insert actual timeline]
+
+## Key Findings
+
+1.
+2.
+3.
+
+## Investigation
+
+[Explain what you observed]
+
+## Detection Logic
+
+[Explain your SPL searches]
+
+## MITRE ATT&CK Mapping
+
+[Insert relevant technique]
+
+## Final Verdict
+
+[Benign / Suspicious / Requires Further Investigation]
+
+## Recommendations
+
+1. Review the affected account.
+2. Verify whether the activity was expected.
+3. Monitor related authentication and process events.
+4. Investigate additional hosts if similar activity appears.
+```
