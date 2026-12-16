@@ -85,3 +85,9 @@ Splunk
 3. Monitor related authentication and process events.
 4. Investigate additional hosts if similar activity appears.
 ```
+```
+<img width="1912" height="516" alt="4" src="https://github.com/user-attachments/assets/61f65c24-f6fb-4919-9c11-ca315201e050" />
+<img width="1888" height="693" alt="Untitled 3" src="https://github.com/user-attachments/assets/3cbe6035-f4ae-49e7-8b61-0ae3dae7303a" />
+<img width="1917" height="516" alt="Untitled" src="https://github.com/user-attachments/assets/edde1d04-86dc-4024-99c1-51cded49a277" />
+<img width="1284" height="516" alt="Untitled2" src="https://github.com/user-attachments/assets/74f33a25-f72a-4998-8b91-ed0ec6568ce6" />
+```
