@@ -26,7 +26,8 @@ soc-windows-incident-investigation/
 └── dashboard/
     └── dashboard-description.md
 ```
-```# SOC Incident Investigation Report
+```
+# SOC Incident Investigation Report
 
 ## Executive Summary
 
@@ -111,4 +112,12 @@ Network Connection
 Full Timeline
    ↓
 SOC Verdict
+```
+```
+<img width="1920" height="1080" alt="Screenshot (56)" src="https://github.com/user-attachments/assets/7f34edf9-2b31-47af-8fe9-36e08fcf3cfd" />
+<img width="1920" height="621" alt="Screenshot (55)" src="https://github.com/user-attachments/assets/67bc0304-3a01-4cc2-be92-6d2d1341f16f" />
+<img width="1920" height="1080" alt="Screenshot (54)" src="https://github.com/user-attachments/assets/ff9f4318-c0d8-413d-afbe-296ac7e29915" />
+<img width="1920" height="1080" alt="Screenshot (53)" src="https://github.com/user-attachments/assets/6aa7d7d6-3a01-46cb-93cb-51e43a029821" />
+<img width="1920" height="1080" alt="Screenshot (52)" src="https://github.com/user-attachments/assets/af441eb0-5340-4842-a817-d49d15496509" />
+<img width="1920" height="1080" alt="Screenshot (51)" src="https://github.com/user-attachments/assets/aaf805ea-bb03-4fab-95e8-81df35f73eae" />
 ```
