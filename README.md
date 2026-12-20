@@ -91,3 +91,24 @@ Splunk
 <img width="1917" height="516" alt="Untitled" src="https://github.com/user-attachments/assets/edde1d04-86dc-4024-99c1-51cded49a277" />
 <img width="1284" height="516" alt="Untitled2" src="https://github.com/user-attachments/assets/74f33a25-f72a-4998-8b91-ed0ec6568ce6" />
 ```
+```
+4625
+Failed Login
+   ↓
+4624
+Successful Login
+   ↓
+4672
+Special Privileges
+   ↓
+4688
+Process Creation
+   ↓
+PowerShell
+   ↓
+Network Connection
+   ↓
+Full Timeline
+   ↓
+SOC Verdict
+```
